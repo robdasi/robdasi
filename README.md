@@ -32,4 +32,4 @@ RAG / vector search · Supabase · Postgres · MySQL · GraphQL · GCP · Docker
 
 **Contact** — [laireslabs.com](https://laireslabs.com) ·
 [linkedin.com/in/robin-laires](https://linkedin.com/in/robin-laires) ·
-robindasilvalaires@gmail.com
+robindsl@icloud.com
